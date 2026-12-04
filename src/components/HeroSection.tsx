@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
-import heroCharacter from "@/assets/hero-character.png";
+import heroCharacterAsset from "@/assets/edna_animated.gif.asset.json";
 import heroHeading from "@/assets/hero-heading.png";
 
 const HeroSection = () => {
@@ -20,7 +20,7 @@ const HeroSection = () => {
           }>
           
           <img
-            src={heroCharacter}
+            src={heroCharacterAsset.url}
             alt="Edna - EduRapport mascot"
             className="relative z-10 w-full animate-float drop-shadow-2xl"
             style={{ animationDuration: "4s" }} />
