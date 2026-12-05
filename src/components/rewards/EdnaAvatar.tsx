@@ -1,4 +1,4 @@
-import ednaWave from "@/assets/edna-wave5.gif.asset.json";
+import ednaAnimatedAsset from "@/assets/edna-animated-transparent.gif.asset.json";
 import { SHOP_ITEMS, type RoomItem } from "@/hooks/use-rewards";
 
 type Props = {
@@ -41,7 +41,7 @@ const EdnaAvatar = ({ equipped, size = "md" }: Props) => {
         </span>
       )}
       <div className="relative">
-        <img src={ednaWave.url} alt="Edna" className={`${s.edna} object-contain drop-shadow`} />
+        <img src={ednaAnimatedAsset.url} alt="Edna" className={`${s.edna} object-contain drop-shadow`} />
         {hat && (
           <span
             className={`absolute -top-2 left-1/2 -translate-x-1/2 ${s.emoji}`}

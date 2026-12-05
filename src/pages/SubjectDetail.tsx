@@ -3,7 +3,8 @@ import { useState, useEffect } from "react";
 import { ArrowLeft, PlayCircle, Music } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import ednaAsset from "@/assets/edna-wave5.gif.asset.json";
+import ednaAnimatedAsset from "@/assets/edna-animated-transparent.gif.asset.json";
+import ednaStillAsset from "@/assets/edna-animated-still.png.asset.json";
 import { Button } from "@/components/ui/button";
 import { getLessonsForSubject } from "@/data/lessons";
 
@@ -41,7 +42,7 @@ const SubjectDetail = () => {
             <div className="relative flex-shrink-0 w-64 md:w-[360px] flex justify-center">
               <div className="relative">
                 <img
-                  src={playAnimation ? ednaAsset.url : `${ednaAsset.url}#static`}
+                  src={playAnimation ? ednaAnimatedAsset.url : ednaStillAsset.url}
                   alt="Edna waving hello"
                   className={`w-56 md:w-72 drop-shadow-xl ${anim("animate-float")}`}
                   style={{ animationDuration: "4s", animationIterationCount: "1" }}
